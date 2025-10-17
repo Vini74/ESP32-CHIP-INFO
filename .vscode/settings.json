@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "gpio_hal.h": "c",
+        "soc_caps.h": "c",
+        "esp32-hal-periman.h": "c",
+        "esp32-hal-gpio.h": "c",
+        "pins_arduino.h": "c"
+    }
+}
